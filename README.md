@@ -6,7 +6,7 @@ A practical, secular synthesis of Zen Buddhism, contemplative practice, and mode
 
 > **Published site target:** [marijnio.github.io/tortoise-zen-playbook](https://marijnio.github.io/tortoise-zen-playbook/) *(configured in `mkdocs.yml`)*
 
-This project is an original cross-book synthesis rather than a book-by-book summary, religious manual, or productivity hack. It reframes ideas from ten foundational texts as testable, grounded human practices—without requiring metaphysical belief or promising permanent bliss.
+This project is an original synthesis rather than a religious manual or productivity hack. It reframes contemplative ideas and modern psychology as testable, grounded human practices—without requiring metaphysical belief or promising permanent bliss.
 
 ---
 
@@ -16,7 +16,7 @@ Every core concept across all twelve chapters follows the **4-Step Concept Ladde
 
 1. **In Plain Language** — Introduces the human friction using an everyday metaphor before any specialist vocabulary appears.
 2. **In Real Life** — Contrasts an automatic, reactive habit with a grounded response using concrete thoughts, dialogue, and physical sensations.
-3. **Tradition & Under the Hood** — Names the formal concept, attributes distinct lineages across source authors, and tucks historical context plus cognitive/neuroscience mechanics into collapsible drawers.
+3. **Tradition & Under the Hood** — Names the formal concept, situates it within relevant contemplative traditions, and tucks historical context plus cognitive/neuroscience mechanics into collapsible drawers.
 4. **Quiet Experiment & Glossary Links** — Offers 2–3 low-pressure observational prompts (`- [ ]`) for ordinary weekdays alongside inline hover tooltips.
 
 ### Built-In Web Book Features
@@ -53,25 +53,6 @@ Every core concept across all twelve chapters follows the **4-Step Concept Ladde
 12. [The Unified Daily & Weekly Practice Loop](docs/part-5/ch12-unified-practice-loop.md)
 
 - [Plain-Language Glossary (45 Terms)](docs/glossary.md)
-
----
-
-## Source Corpus (10 Synthesized Books)
-
-Rather than flattening distinct voices into one generic tone, chapters attribute lineage differences explicitly across these ten foundational works:
-
-| Book | Author(s) | Lineage / Lens | Core Contribution |
-| :--- | :--- | :--- | :--- |
-| *Zen Mind, Beginner's Mind* | Shunryu Suzuki | Sōtō Zen | Non-striving (*shoshin*), dropping the "gaining idea," posture as immediate feedback |
-| *Everyday Zen: Love & Work* | Charlotte Joko Beck | Ordinary Mind Zen | Separating raw sensation from emotional stories, *ego-ideal*, *no exchange* |
-| *Opening the Hand of Thought* | Kōshō Uchiyama | Sōtō Zen | Releasing thought-chasing without suppression, drift-and-return baseline |
-| *Zen Flesh, Zen Bones* | Paul Reps & Nyogen Senzaki | Rinzai / Classic Parables | Breaking binary logic via *koans*, emptying assumptions, *Centering* micro-pauses |
-| *Buddhism Without Beliefs* | Stephen Batchelor | Secular Buddhism | Existential agnosticism, practice over dogma, egalitarian community |
-| *Why Buddhism is True* | Robert Wright | Evolutionary Psychology | *Modular mind*, *negativity bias*, craving loops, *Default Mode Network* |
-| *The Way of Zen* | Alan Watts | Philosophical / Taoist-Zen | *Non-duality*, *wu-wei*, map-vs.-territory traps, floodlight awareness |
-| *The Heart of the Buddha's Teaching* | Thich Nhat Hanh | Engaged / Vietnamese Zen | Practical Four Noble Truths, *interbeing*, deep listening, loving speech |
-| *Hardcore Zen* | Brad Warner | Modern Sōtō Zen | Anti-guru realism, demystifying *satori*, grounding clarity in ordinary chores |
-| *When Things Fall Apart* | Pema Chödrön | Tibetan-Rooted Practice | Leaning into fear, *groundlessness*, *maitri*, *tonglen*, catching hooks |
 
 ---
 
@@ -143,7 +124,7 @@ All internal links, glossary abbreviations, admonitions, task lists, and Mermaid
 
 ## Copyright, Originality & Editorial Standards
 
-All prose in this repository is newly written original synthesis governed by [`STYLE_GUIDE.md`](STYLE_GUIDE.md). No copyrighted source books (`.epub`, `.mobi`, `.pdf`), extracted text dumps, or working research files are tracked or committed in Git; `.gitignore` explicitly excludes `Sources/`, `sources/`, `extracted/`, `briefs/`, `site/`, `.venv/`, and ebook/PDF extensions.
+All prose in this repository is newly written original synthesis governed by [`STYLE_GUIDE.md`](STYLE_GUIDE.md). Local build artifacts and working directories (`site/`, `.venv/`, etc.) are excluded via `.gitignore`.
 
 ---
 
