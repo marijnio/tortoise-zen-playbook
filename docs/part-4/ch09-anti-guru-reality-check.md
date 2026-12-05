@@ -31,9 +31,9 @@ flowchart LR
 ```
 
 ??? info "Tradition & Source Context"
-    Here the ten books offer a revealing internal debate worth keeping visible. Classical Rinzai collections like Reps and Senzaki's *Zen Flesh, Zen Bones* emphasize dramatic *kensho* sparks—moments where long *koan* pressure suddenly pops open dualistic perception. Yet even the *Mumonkan* and Kakuan's *Ten Bulls* insist that blank emptiness (Bull Picture 8) is unfinished until you return to the messy street (Picture 10).
+    Here Zen lineages offer a revealing internal debate worth keeping visible. Classical Rinzai collections like Reps and Senzaki's *Zen Flesh, Zen Bones* emphasize dramatic *kensho* sparks—moments where long *koan* pressure suddenly pops open dualistic perception. Yet even the *Mumonkan* and Kakuan's *Ten Bulls* insist that blank emptiness (Bull Picture 8) is unfinished until you return to the messy street (Picture 10).
 
-    Sōtō teachers in our corpus—Shunryu Suzuki, Kōshō Uchiyama, and Brad Warner—actively warn against chasing *satori* experiences altogether. Uchiyama dismisses dramatic bliss vs. foggy boredom as mere "scenery" driven by humidity or fatigue, while Warner points out that hanging your practice on fleeting highs turns meditation into a cheap drug chase.
+    Sōtō teachers—such as Shunryu Suzuki, Kōshō Uchiyama, and Brad Warner—actively warn against chasing *satori* experiences altogether. Uchiyama dismisses dramatic bliss vs. foggy boredom as mere "scenery" driven by humidity or fatigue, while Warner points out that hanging your practice on fleeting highs turns meditation into a cheap drug chase.
 
 ??? note "Under the Hood: Psychology & Brain"
     Neuroscience explains why peak contemplative highs never stay permanent: **sensory adaptation** and **homeostatic regulation** quickly normalize any novel autonomic state. Treating a transient dopamine/endorphin glow (or temporary default-mode quiet) as the permanent baseline sets up **contrast-effect disappointment** as soon as ordinary stress resumes.
@@ -62,7 +62,7 @@ flowchart LR
 Psychologists call using meditative concepts to dodge unresolved conflict, grief, or personal responsibility **spiritual bypassing**. Brad Warner (*Hardcore Zen*) pairs this critique with a fierce warning against **guru worship**: nobody—no roshi, bestselling author, or influencer—can hand you clarity like a diploma, and treating teachers as infallible magic authorities mostly lets students evade adult judgment. Stephen Batchelor (*Buddhism Without Beliefs*) warns from the teacher's side too: altruistic roles carry the subtle hazard of **narcissistic inflation**, imagining yourself as an enlightened rescuer above ordinary human flaws.
 
 ??? info "Tradition & Source Context"
-    Across the corpus, anti-authoritarian honesty runs strong. Uchiyama (*Opening the Hand of Thought*) warns against *gurupu boke* ("group stupidity")—surrendering personal discernment to institutional status or herd consensus—and critiques *rokudō zen* (practicing out of spiritual greed, escapism, or competitiveness).
+    Across these lineages, anti-authoritarian honesty runs strong. Uchiyama (*Opening the Hand of Thought*) warns against *gurupu boke* ("group stupidity")—surrendering personal discernment to institutional status or herd consensus—and critiques *rokudō zen* (practicing out of spiritual greed, escapism, or competitiveness).
 
     Charlotte Joko Beck (*Everyday Zen*) declares bluntly that **life itself is your only true Master**, while Brad Warner describes a worthwhile teacher not as a soothing comforter, but as someone honest enough to smash your comforting "teddy-bear beliefs." Batchelor proposes replacing rigid guru hierarchies with **communities of friendship**—peer mentorship where teachers aim to make themselves redundant rather than indispensable.
 
