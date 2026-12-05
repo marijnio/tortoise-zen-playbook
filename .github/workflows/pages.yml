@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -34,15 +36,45 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/pip
-          key: ${{ runner.os }}-mkdocs-material-${{ hashFiles('mkdocs.yml') }}
+          key: ${{ runner.os }}-mkdocs-material-pillow-${{ hashFiles('mkdocs.yml') }}
           restore-keys: |
+            ${{ runner.os }}-mkdocs-material-pillow-
             ${{ runner.os }}-mkdocs-material-
 
-      - name: Install MkDocs Material
-        run: pip install "mkdocs-material>=9.6,<10"
+      - name: Install Python dependencies
+        run: pip install "mkdocs-material>=9.6,<10" "Pillow>=10"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Mermaid CLI for diagram rendering
+        run: |
+          CHROME_BIN="$(command -v google-chrome || command -v chromium || command -v chromium-browser || true)"
+          if [ -n "$CHROME_BIN" ]; then
+            export PUPPETEER_SKIP_DOWNLOAD=true
+            echo "PUPPETEER_EXECUTABLE_PATH=$CHROME_BIN" >> "$GITHUB_ENV"
+          fi
+          npm install --no-save --prefix /tmp/mermaid-cli @mermaid-js/mermaid-cli@11
 
       - name: Build site (strict)
         run: mkdocs build --strict
+
+      - name: Build universal EPUB
+        run: python3 scripts/build_epub.py --output site/downloads/secular-zen-os.epub --mmdc /tmp/mermaid-cli/node_modules/.bin/mmdc
+
+      - name: Validate EPUB with W3C EPUBCheck
+        run: |
+          curl -fsSL https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip -o /tmp/epubcheck.zip
+          unzip -q /tmp/epubcheck.zip -d /tmp/epubcheck
+          java -jar /tmp/epubcheck/epubcheck-5.4.0/epubcheck.jar site/downloads/secular-zen-os.epub
+
+      - name: Upload EPUB workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: secular-zen-os-epub
+          path: site/downloads/secular-zen-os.epub
 
       - name: Setup Pages
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
