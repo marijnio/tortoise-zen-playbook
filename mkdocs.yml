@@ -2,7 +2,7 @@ site_name: Secular Zen OS
 site_description: >-
   A practical, secular synthesis of Zen Buddhism, contemplative practice,
   and modern psychology for everyday clarity.
-site_url: https://marijnio.github.io/secular-zen-os-playbook/
+site_url: https://marijnio.github.io/tortoise-zen-playbook/
 
 theme:
   name: material
