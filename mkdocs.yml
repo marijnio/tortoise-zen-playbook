@@ -1,0 +1,84 @@
+site_name: Secular Zen OS
+site_description: >-
+  A practical, secular synthesis of Zen Buddhism, contemplative practice,
+  and modern psychology for everyday clarity.
+site_url: https://marijnio.github.io/secular-zen-os-playbook/
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - content.tooltips
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.snippets:
+      auto_append:
+        - includes/abbreviations.md
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Home: index.md
+  - "Part I: Seeing Clearly":
+      - "1. Beginner's Mind & Unlearning": part-1/ch01-beginners-mind.md
+      - "2. Breaking Rigid Thinking & Paradox": part-1/ch02-paradox-and-rigid-thinking.md
+  - "Part II: Secular Grounding":
+      - "3. Agnostic Practice & Living Now": part-2/ch03-agnostic-practice.md
+      - "4. Non-Duality & The Illusion of Control": part-2/ch04-non-duality-and-control.md
+  - "Part III: The Mind's Wiring":
+      - "5. Evolutionary Traps & Craving": part-3/ch05-evolutionary-traps.md
+      - "6. Opening the Hand of Thought": part-3/ch06-opening-the-hand-of-thought.md
+  - "Part IV: Friction & Difficulty":
+      - "7. Everyday Reactivity in Love & Work": part-4/ch07-everyday-reactivity.md
+      - "8. When Things Fall Apart": part-4/ch08-when-things-fall-apart.md
+      - "9. The Anti-Guru Reality Check": part-4/ch09-anti-guru-reality-check.md
+  - "Part V: Compassionate Action & Daily Rhythm":
+      - "10. Ethical Clarity & Deep Listening": part-5/ch10-ethical-clarity-and-listening.md
+      - "11. Working with Narrative & Self-Deception": part-5/ch11-narrative-and-self-deception.md
+      - "12. The Unified Daily & Weekly Practice Loop": part-5/ch12-unified-practice-loop.md
+  - Glossary: glossary.md
