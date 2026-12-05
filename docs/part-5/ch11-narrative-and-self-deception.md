@@ -92,7 +92,7 @@ Charlotte Joko Beck (*Everyday Zen*) describes this layer of defensive drama as 
 When **anatta** (non-fixed self) and **shoshin** (beginner's mind) meet daily life, the payoff isn't mystical detachment—it is **humor and rapid model updating**. You stop treating your habits, reputation, and past verdicts like an inflexible statue that must be guarded at all costs. Instead, as Stephen Batchelor puts it, identity becomes an open, responsive craft: you notice when a mental model stops fitting reality, laugh lightly at the press secretary's spin, update your assumptions, and keep moving.
 
 ??? info "Tradition & Source Context"
-    Notice how humor threads through almost every lineage in our corpus whenever ego gets too solemn: Alan Watts (*The Way of Zen*) points to Ch'an masters laughing off pompous questions; Reps and Senzaki's *101 Zen Stories* burst with earthy wit deflating self-important scholars; Brad Warner (*Hardcore Zen*) pokes relentless fun at his own vanity; and Chödrön reminds readers not to take their neurotic "story lines" so tragically seriously.
+    Notice how humor threads through almost every contemplative lineage whenever ego gets too solemn: Alan Watts (*The Way of Zen*) points to Ch'an masters laughing off pompous questions; Reps and Senzaki's *101 Zen Stories* burst with earthy wit deflating self-important scholars; Brad Warner (*Hardcore Zen*) pokes relentless fun at his own vanity; and Chödrön reminds readers not to take their neurotic "story lines" so tragically seriously.
 
     Humor isn't trivial—it is the quickest somatic proof that you have stepped outside rigid identification with **small mind**.
 

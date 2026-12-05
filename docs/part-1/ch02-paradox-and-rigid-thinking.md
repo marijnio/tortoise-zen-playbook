@@ -64,7 +64,7 @@ flowchart LR
 ??? info "Tradition & Source Context"
     In *Zen Flesh, Zen Bones*, the *Gateless Gate* (*Mumonkan*) collects 48 Ch'an *koans*—such as Joshu's famous "Mu!" when asked if a dog has Buddha-nature. Master Mumon warns readers explicitly not to interpret "Mu" as literal "nothingness" nor as affirmation; it acts like a hot iron ball you can neither swallow nor spit out until discursive guessing collapses.
 
-    Here the corpus splits productively in method: Rinzai training (*Zen Flesh, Zen Bones*) actively cranks up conceptual pressure via *koan* and *mondo* shocks, whereas Sōtō teachers like Suzuki and Uchiyama largely set formal *koans* aside, warning that striving to "pass" a *koan* easily turns into another *gaining idea*. Yet both lineages agree on the diagnosis: discursive logic cannot think its way out of an ego-made bind.
+    Here traditions split productively in method: Rinzai training (*Zen Flesh, Zen Bones*) actively cranks up conceptual pressure via *koan* and *mondo* shocks, whereas Sōtō teachers like Suzuki and Uchiyama largely set formal *koans* aside, warning that striving to "pass" a *koan* easily turns into another *gaining idea*. Yet both lineages agree on the diagnosis: discursive logic cannot think its way out of an ego-made bind.
 
 ??? note "Under the Hood: Psychology & Brain"
     Alan Watts (*The Way of Zen*) captures this bind using a classic metaphor: the centipede who forgets how to walk once asked which leg moves after which. In neuroscience terms, **hyper-reflexivity** happens when deliberate, sequential executive control (prefrontal monitoring) tries to micromanage fluid, parallel processes or emotional integration.

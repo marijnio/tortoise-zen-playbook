@@ -2,7 +2,7 @@
 
 Every so often, life stops presenting manageable inconveniences and pulls the rug out completely: a sudden layoff, a frightening diagnosis, a betrayal, a breakup, or a wave of grief that no productivity routine can schedule away. In those weeks, our familiar coping strategies collapse, and the mind screams for solid ground right now.
 
-This chapter draws deeply from Pema Chödrön (*When Things Fall Apart*), the corpus's clearest voice on acute fear, vulnerability, and emotional breakdown, paired with Stephen Batchelor (*Buddhism Without Beliefs*) on facing uncertainty honestly without comforting fictions, Charlotte Joko Beck (*Everyday Zen*) on dropping false hope, and Thich Nhat Hanh (*The Heart of the Buddha's Teaching*) on holding intense pain tenderly rather than fighting it.
+This chapter draws deeply from Pema Chödrön (*When Things Fall Apart*), one of the clearest voices on acute fear, vulnerability, and emotional breakdown, paired with Stephen Batchelor (*Buddhism Without Beliefs*) on facing uncertainty honestly without comforting fictions, Charlotte Joko Beck (*Everyday Zen*) on dropping false hope, and Thich Nhat Hanh (*The Heart of the Buddha's Teaching*) on holding intense pain tenderly rather than fighting it.
 
 ---
 

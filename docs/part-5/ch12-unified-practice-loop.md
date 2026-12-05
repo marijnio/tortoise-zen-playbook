@@ -1,8 +1,8 @@
 # Chapter 12: The Unified Daily & Weekly Practice Loop
 
-Reading ten thoughtful books about clarity without turning them into a simple, durable weekly rhythm is like studying swimming diagrams on dry land—interesting, comforting, and largely useless once you step off the dock. At the same time, piling on a rigid ninety-minute monastic routine that collapses by Thursday morning only reinforces perfectionist guilt.
+Reading thoughtful books about clarity without turning them into a simple, durable weekly rhythm is like studying swimming diagrams on dry land—interesting, comforting, and largely useless once you step off the dock. At the same time, piling on a rigid ninety-minute monastic routine that collapses by Thursday morning only reinforces perfectionist guilt.
 
-This final chapter pulls all ten voices together into one realistic, anti-perfectionist **operating system** for ordinary weeks: Shunryu Suzuki's steady *zazen* and single-task absorption, Paul Reps and Nyogen Senzaki's *Centering* micro-portals and *Ten Bulls* return to the marketplace, Thich Nhat Hanh's *kinhin* walking and *samu* daily work, Kōshō Uchiyama's long-haul patience, Robert Wright's RAIN loop, Charlotte Joko Beck's somatic container, Pema Chödrön's *maitri* ("the path is the goal"), Alan Watts's unforced flow, Brad Warner's mundane balance, and Stephen Batchelor's egalitarian *sangha*.
+This final chapter weaves these practical threads together into one realistic, anti-perfectionist **operating system** for ordinary weeks: Shunryu Suzuki's steady *zazen* and single-task absorption, Paul Reps and Nyogen Senzaki's *Centering* micro-portals and *Ten Bulls* return to the marketplace, Thich Nhat Hanh's *kinhin* walking and *samu* daily work, Kōshō Uchiyama's long-haul patience, Robert Wright's RAIN loop, Charlotte Joko Beck's somatic container, Pema Chödrön's *maitri* ("the path is the goal"), Alan Watts's unforced flow, Brad Warner's mundane balance, and Stephen Batchelor's egalitarian *sangha*.
 
 ---
 
@@ -65,7 +65,7 @@ flowchart LR
     3. **Name the Story:** *"My brain is shouting 'they're blaming us unfairly—crush them with receipts.'"* Ask quietly: *"Am I sure they even saw yesterday's updated log?"*
     4. **Choose One Honest Step:** Write a calm, factual note sharing the shipping timeline clearly without sarcasm, then take a two-minute walk down the hall.
 
-Notice how this compact loop weaves together every core skill across the ten source books—moving cleanly from automatic hook back into grounded choice:
+Notice how this compact loop weaves together every core skill explored in this playbook—moving cleanly from automatic hook back into grounded choice:
 
 ```mermaid
 flowchart LR

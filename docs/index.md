@@ -2,7 +2,7 @@
 
 Most of us do not struggle because we lack information, productivity tools, or good intentions. We struggle because our minds run an automatic background script: brace against discomfort, chase the next reassuring win, replay old conversations, and argue with reality whenever a day goes sideways.
 
-This web book is an original, secular synthesis of **ten foundational works** across Zen Buddhism, Secular Buddhism, Tibetan-rooted contemplative practice, and evolutionary psychology. It is not a religious manual, a book-by-book summary, or a productivity hack designed to optimize you into permanent calm. Instead, it offers a grounded **operating system** for meeting thoughts, emotions, relationships, work, and uncertainty directly—without requiring belief in metaphysical claims or performing "spiritual" detachment.
+This web book is an original, secular synthesis drawing on Zen Buddhism, Secular Buddhism, Tibetan-rooted contemplative practice, and evolutionary psychology. It is not a religious manual, an academic summary, or a productivity hack designed to optimize you into permanent calm. Instead, it offers a grounded **operating system** for meeting thoughts, emotions, relationships, work, and uncertainty directly—without requiring belief in metaphysical claims or performing "spiritual" detachment.
 
 !!! note "Editorial & Wellbeing Note"
     This book is an AI-assisted editorial synthesis created for educational and philosophical reflection. It does not constitute medical, psychiatric, or clinical therapy advice, and it is not a substitute for professional mental health care.
@@ -49,22 +49,5 @@ flowchart LR
   - [12. The Unified Daily & Weekly Practice Loop](part-5/ch12-unified-practice-loop.md)
 
 ---
-
-## The 10 Source Traditions & Voices
-
-Rather than flattening distinct lineages into one generic voice, each chapter keeps track of where an idea comes from and where authors agree, refine, or challenge one another:
-
-| Source Book | Author(s) | Lineage / Lens | Core Contribution to This Synthesis |
-| :--- | :--- | :--- | :--- |
-| *Zen Mind, Beginner's Mind* | Shunryu Suzuki | Sōtō Zen | Non-striving, posture as feedback, dropping the "gaining idea" |
-| *Everyday Zen: Love & Work* | Charlotte Joko Beck | Ordinary Mind Zen | Spotting emotional wrappers, projections in relationships and work |
-| *Opening the Hand of Thought* | Kōshō Uchiyama | Sōtō Zen | Letting thoughts come and go without clenching or chasing |
-| *Zen Flesh, Zen Bones* | Paul Reps & Nyogen Senzaki | Rinzai / Classic Parables | Breaking rigid logic, *koan* inquiry, emptying fixed assumptions |
-| *Buddhism Without Beliefs* | Stephen Batchelor | Secular Buddhism | Existential agnosticism, practice over dogma, active ethical engagement |
-| *Why Buddhism is True* | Robert Wright | Evolutionary Psychology | *Modular mind*, craving traps, perceptual illusions, cognitive bias |
-| *The Way of Zen* | Alan Watts | Philosophical / Taoist-Zen | *Non-duality*, *wu-wei*, map-vs-territory traps in Western thought |
-| *The Heart of the Buddha's Teaching* | Thich Nhat Hanh | Engaged / Vietnamese Zen | Practical Four Noble Truths, *interbeing*, deep listening |
-| *Hardcore Zen* | Brad Warner | Modern Sōtō Zen | Punk-rock anti-pretentiousness, demystifying *satori*, raw reality |
-| *When Things Fall Apart* | Pema Chödrön | Tibetan-Rooted Practice | Leaning into fear, *groundlessness*, *shenpa*, unconditional friendliness |
 
 Begin with [Chapter 1: Beginner's Mind & Unlearning](part-1/ch01-beginners-mind.md), or browse the [Plain-Language Glossary](glossary.md) anytime a term needs quick grounding.
