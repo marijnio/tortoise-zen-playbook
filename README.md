@@ -4,7 +4,7 @@
 
 A practical, secular synthesis of Zen Buddhism, contemplative practice, and modern cognitive and evolutionary psychology—built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) as an everyday operating system for meeting thoughts, emotions, relationships, work, and uncertainty.
 
-> **Published site target:** [marijnio.github.io/secular-zen-os-playbook](https://marijnio.github.io/secular-zen-os-playbook/) *(configured in `mkdocs.yml`)*
+> **Published site target:** [marijnio.github.io/tortoise-zen-playbook](https://marijnio.github.io/tortoise-zen-playbook/) *(configured in `mkdocs.yml`)*
 
 This project is an original cross-book synthesis rather than a book-by-book summary, religious manual, or productivity hack. It reframes ideas from ten foundational texts as testable, grounded human practices—without requiring metaphysical belief or promising permanent bliss.
 
