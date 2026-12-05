@@ -4,7 +4,8 @@
 
 A practical, secular synthesis of Zen Buddhism, contemplative practice, and modern cognitive and evolutionary psychology—built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) as an everyday operating system for meeting thoughts, emotions, relationships, work, and uncertainty.
 
-> **Published site target:** [marijnio.github.io/tortoise-zen-playbook](https://marijnio.github.io/tortoise-zen-playbook/) *(configured in `mkdocs.yml`)*
+> **Published site target:** [marijnio.github.io/tortoise-zen-playbook](https://marijnio.github.io/tortoise-zen-playbook/) *(configured in `mkdocs.yml`)*  
+> **Universal EPUB target:** [secular-zen-os.epub](https://marijnio.github.io/tortoise-zen-playbook/downloads/secular-zen-os.epub) *(generated automatically alongside GitHub Pages)*
 
 This project is an original synthesis rather than a religious manual or productivity hack. It reframes contemplative ideas and modern psychology as testable, grounded human practices—without requiring metaphysical belief or promising permanent bliss.
 
@@ -62,6 +63,8 @@ Every core concept across all twelve chapters follows the **4-Step Concept Ladde
 .
 ├── mkdocs.yml                  # MkDocs Material configuration, extensions, and navigation
 ├── STYLE_GUIDE.md              # Editorial voice, 4-Step Ladder, visual, and hygiene rules
+├── scripts/
+│   └── build_epub.py           # Universal EPUB 3 + NCX builder (portrait diagrams & cover)
 ├── includes/
 │   └── abbreviations.md        # 45 plain-language tooltip definitions (<25 words each)
 └── docs/
@@ -114,7 +117,17 @@ Open the local URL printed in your terminal (typically `http://127.0.0.1:8000`) 
 
 All internal links, glossary abbreviations, admonitions, task lists, and Mermaid blocks must pass with zero warnings.
 
-### 4. Deploy to GitHub Pages (Optional)
+### 4. Build the Universal EPUB (Optional)
+
+Install `Pillow` in `.venv` and `@mermaid-js/mermaid-cli` (`mmdc`) for portrait diagram rendering:
+
+```bash
+uv pip install --python .venv/bin/python pillow
+npm install --prefix /tmp/mermaid-cli @mermaid-js/mermaid-cli@11
+.venv/bin/python scripts/build_epub.py --output site/downloads/secular-zen-os.epub --mmdc /tmp/mermaid-cli/node_modules/.bin/mmdc
+```
+
+### 5. Deploy to GitHub Pages (Optional)
 
 ```bash
 .venv/bin/mkdocs gh-deploy --strict

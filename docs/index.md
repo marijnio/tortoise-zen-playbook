@@ -7,6 +7,11 @@ This web book is an original, secular synthesis drawing on Zen Buddhism, Secular
 !!! note "Editorial & Wellbeing Note"
     This book is an AI-assisted editorial synthesis created for educational and philosophical reflection. It does not constitute medical, psychiatric, or clinical therapy advice, and it is not a substitute for professional mental health care.
 
+<!-- epub-omit-start -->
+!!! tip "Read Offline on Any E-Reader"
+    Prefer reading on an e-reader or tablet? [Download the universal EPUB edition](https://marijnio.github.io/tortoise-zen-playbook/downloads/secular-zen-os.epub) — built automatically alongside the web book with reflowable typography and portrait-friendly diagrams.
+<!-- epub-omit-end -->
+
 ---
 
 ## How the Book Is Built
